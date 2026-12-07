@@ -2711,6 +2711,16 @@
       "trialStartDate": "2026-12-07",
       "trialEndDate": "2027-01-26",
       "status": "Active Trial"
+    },
+    {
+      "trialId": "TRL-FE26BB46-ACE6",
+      "customerName": "Divya",
+      "phone": "8891661210",
+      "email": "divyakr1991@gmail.com",
+      "deviceId": "android-08c59f88d2f6358c",
+      "trialStartDate": "2026-12-07",
+      "trialEndDate": "2027-01-26",
+      "status": "Active Trial"
     }
   ]
 }
