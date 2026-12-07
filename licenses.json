@@ -2711,6 +2711,16 @@
       "trialStartDate": "2026-12-06",
       "trialEndDate": "2027-01-25",
       "status": "Active Trial"
+    },
+    {
+      "trialId": "TRL-4CF7DFE0-6E2B",
+      "customerName": "bibin",
+      "phone": "8111919626",
+      "email": "bibinmeleth@gmail.com",
+      "deviceId": "android-3c72ac1b7bf48aa1",
+      "trialStartDate": "2026-12-07",
+      "trialEndDate": "2027-01-26",
+      "status": "Active Trial"
     }
   ]
 }
