@@ -2721,6 +2721,16 @@
       "trialStartDate": "2026-12-07",
       "trialEndDate": "2027-01-26",
       "status": "Active Trial"
+    },
+    {
+      "trialId": "TRL-A08BB565-8025",
+      "customerName": "Tinil Jose",
+      "phone": "9986927829",
+      "email": "tinil. jose@gmail.com",
+      "deviceId": "android-2e6766d62241c317",
+      "trialStartDate": "2026-12-07",
+      "trialEndDate": "2027-01-26",
+      "status": "Active Trial"
     }
   ]
 }
