@@ -2711,6 +2711,16 @@
       "trialStartDate": "2026-12-08",
       "trialEndDate": "2027-01-27",
       "status": "Active Trial"
+    },
+    {
+      "trialId": "TRL-A2355E52-739D",
+      "customerName": "chummarofficial",
+      "phone": "",
+      "email": "chummarofficial@gmail.com",
+      "deviceId": "android-1009b908de66534e",
+      "trialStartDate": "2026-12-08",
+      "trialEndDate": "2027-01-27",
+      "status": "Active Trial"
     }
   ]
 }
