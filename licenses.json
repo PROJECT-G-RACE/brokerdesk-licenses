@@ -2721,6 +2721,16 @@
       "trialStartDate": "2026-12-08",
       "trialEndDate": "2027-01-27",
       "status": "Active Trial"
+    },
+    {
+      "trialId": "TRL-412B53C4-9ED9",
+      "customerName": "Eldhose",
+      "phone": "+447979356350",
+      "email": "eldhosesoman@gmail.com",
+      "deviceId": "android-c71d1a8e492d0cf7",
+      "trialStartDate": "2026-12-09",
+      "trialEndDate": "2027-01-28",
+      "status": "Active Trial"
     }
   ]
 }
